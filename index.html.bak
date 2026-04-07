@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Secret Place Resto Bar – Premium Dining & Nightlife, Bengaluru</title>
+  <meta name="description" content="The Secret Place Resto Bar – Bengaluru's most exclusive hidden destination for premium dining, signature cocktails, exotic mocktails, and unforgettable nightlife experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-glow"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" role="navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="The Secret Place Resto Bar">
+        <img src="images/logo.jpeg" alt="The Secret Place Restobar Logo" class="nav-logo-img" />
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#drinks" class="nav-link">Drinks</a></li>
+        <li><a href="#food" class="nav-link">Food</a></li>
+        <li><a href="#about" class="nav-link">Our Story</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reservation" class="nav-link nav-cta">Reserve Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero-section" aria-label="Hero">
+    <div class="hero-bg">
+      <img src="images/image.png" alt="The Secret Place Resto Bar – actual venue at night" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>✦</span>&nbsp;Bengaluru's Best Kept Secret&nbsp;<span>✦</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line-reveal">Step Into</span>
+        <span class="line-reveal accent-gold">The Secret</span>
+      </h1>
+      <p class="hero-sub">Where Nights Turn Into Experiences</p>
+      <div class="hero-divider">
+        <span></span><svg width="24" height="24" viewBox="0 0 24 24" fill="#D4AF37"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg><span></span>
+      </div>
+      <div class="hero-buttons">
+        <a href="#reservation" id="btn-reserve" class="btn btn-gold">Reserve Table</a>
+        <a href="#drinks" id="btn-menu" class="btn btn-outline">Explore Menu</a>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll to discover</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SIGNATURE DRINKS ===== -->
+  <section id="drinks" class="section drinks-section" aria-labelledby="drinks-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Crafted with Passion</span>
+        <h2 id="drinks-heading" class="section-title">Signature Drinks</h2>
+        <p class="section-desc">From smoky whiskey cocktails to radiant exotic mocktails — every glass tells a story.</p>
+      </div>
+      <div class="drinks-hero-image">
+        <div class="drinks-img-wrap">
+          <img src="images/signature_drinks.jpg" alt="Signature cocktails and mocktails at The Secret Place" loading="lazy" />
+          <div class="drinks-img-overlay"></div>
+        </div>
+      </div>
+      <div class="drinks-grid">
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🍸</div>
+          <h3>Gold Rush Martini</h3>
+          <p>Honey bourbon, fresh lemon, and a touch of gold shimmer — our signature in a glass.</p>
+          <span class="drink-tag">Cocktail</span>
+        </div>
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🍹</div>
+          <h3>Secret Garden</h3>
+          <p>Elderflower, cucumber, mint, and sparkling water — a garden in every sip.</p>
+          <span class="drink-tag">Mocktail</span>
+        </div>
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🥃</div>
+          <h3>Midnight Noir</h3>
+          <p>Single malt whiskey, black cherry reduction, vanilla, and smoked rosemary.</p>
+          <span class="drink-tag">Cocktail</span>
+        </div>
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🌺</div>
+          <h3>Ruby Sunrise</h3>
+          <p>Hibiscus, pomegranate, ginger kombucha, and citrus zest. Pure radiance.</p>
+          <span class="drink-tag">Mocktail</span>
+        </div>
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🍋</div>
+          <h3>The Kingmaker</h3>
+          <p>Premium aged rum, passionfruit, Thai basil, and a smoky mezcal float.</p>
+          <span class="drink-tag">Cocktail</span>
+        </div>
+        <div class="drink-card" data-aos>
+          <div class="drink-icon">🫧</div>
+          <h3>Cloud Nine</h3>
+          <p>Lychee, coconut cream, blue pea butterfly, rose water — cloud in a glass.</p>
+          <span class="drink-tag">Mocktail</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOP FOODS ===== -->
+  <section id="food" class="section food-section" aria-labelledby="food-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Culinary Excellence</span>
+        <h2 id="food-heading" class="section-title">Top Foods</h2>
+        <p class="section-desc">Premium plates crafted to perfection — every dish a masterpiece.</p>
+      </div>
+      <div class="food-hero-image">
+        <div class="food-img-wrap">
+          <img src="images/top_food.jpg" alt="Premium gourmet food at The Secret Place" loading="lazy" />
+          <div class="food-img-overlay"></div>
+        </div>
+      </div>
+      <div class="food-grid">
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🥩</div>
+            <div class="food-info">
+              <h3>Secret Sizzler Platter</h3>
+              <p>Marinated tenderloin, crispy potatoes, grilled vegetables on a sizzling cast iron plate.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 649</span>
+                <span class="food-badge chef">Chef's Pick</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🍗</div>
+            <div class="food-info">
+              <h3>Gold Grilled Chicken</h3>
+              <p>Free-range chicken glazed with truffle butter, served with saffron risotto and microgreens.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 549</span>
+                <span class="food-badge">Bestseller</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🦐</div>
+            <div class="food-info">
+              <h3>Royal Prawn Platter</h3>
+              <p>Tiger prawns in garlic butter sauce, lemon zest, and chilli oil served with artisan bread.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 749</span>
+                <span class="food-badge chef">Chef's Pick</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🍔</div>
+            <div class="food-info">
+              <h3>Secret Wagyu Burger</h3>
+              <p>Wagyu beef patty, aged cheddar, caramelized onions, truffle aioli in a brioche bun.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 499</span>
+                <span class="food-badge">Popular</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🍕</div>
+            <div class="food-info">
+              <h3>Black Truffle Pizza</h3>
+              <p>Charcoal base, truffle cream, wild mushrooms, grana padano, and fresh thyme.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 599</span>
+                <span class="food-badge">Exclusive</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="food-card" data-aos>
+          <div class="food-card-inner">
+            <div class="food-emoji">🥗</div>
+            <div class="food-info">
+              <h3>Midnight Caesar</h3>
+              <p>Charred romaine, crispy pancetta, 62° egg, black pepper parmesan, house dressing.</p>
+              <div class="food-meta">
+                <span class="food-price">₹ 349</span>
+                <span class="food-badge">Healthy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-aos>
+          <div class="about-emblem">
+            <div class="emblem-ring outer"></div>
+            <div class="emblem-ring middle"></div>
+            <div class="emblem-center">
+              <span class="emblem-star">✦</span>
+              <span class="emblem-year">Est. 2022</span>
+            </div>
+          </div>
+          <div class="about-stat-grid">
+            <div class="about-stat">
+              <span class="stat-num">50<sup>+</sup></span>
+              <span class="stat-label">Signature Drinks</span>
+            </div>
+            <div class="about-stat">
+              <span class="stat-num">100<sup>+</sup></span>
+              <span class="stat-label">Menu Items</span>
+            </div>
+            <div class="about-stat">
+              <span class="stat-num">5⭐</span>
+              <span class="stat-label">Avg. Rating</span>
+            </div>
+            <div class="about-stat">
+              <span class="stat-num">10K<sup>+</sup></span>
+              <span class="stat-label">Happy Guests</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos>
+          <span class="section-tag">Our Story</span>
+          <h2 id="about-heading" class="section-title left">
+            A Hidden Gem<br/>Behind The City Lights
+          </h2>
+          <div class="about-divider"></div>
+          <p class="about-para">
+            Tucked away in the heart of Bengaluru, <strong>The Secret Place Resto Bar</strong> was born from a vision — to create a sanctuary where luxury meets nightlife, where every corner whispers an untold story.
+          </p>
+          <p class="about-para">
+            Not just a restaurant. Not merely a bar. It is a <em>destination</em> — known only to those who seek the extraordinary. From handcrafted cocktails that glow in the dark to gourmet platters that redefine fine dining, every detail here is curated with obsession.
+          </p>
+          <p class="about-para">
+            Whether you arrive for a quiet evening with a loved one or a grand celebration with your tribe, The Secret Place wraps every moment in golden warmth, music, and memories that last a lifetime.
+          </p>
+          <blockquote class="about-quote">
+            "Some places are found on maps. Ours is found in the heart."
+          </blockquote>
+          <a href="#reservation" class="btn btn-gold">Make a Reservation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EVENTS / NIGHTLIFE ===== -->
+  <section id="events" class="section events-section" aria-labelledby="events-heading">
+    <div class="events-bg">
+      <img src="images/events_nightlife.jpg" alt="Events and nightlife at The Secret Place" loading="lazy" />
+      <div class="events-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Every Night Is An Event</span>
+        <h2 id="events-heading" class="section-title">Nightlife & Events</h2>
+        <p class="section-desc light">We don't do ordinary evenings. Every night at The Secret Place is an experience crafted for the senses.</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-card" data-aos>
+          <div class="event-icon">🎧</div>
+          <h3>DJ Nights</h3>
+          <p>Every Friday & Saturday — the city's best DJs spinning beats till late. Reserve your spot.</p>
+          <span class="event-day">Fri & Sat</span>
+        </div>
+        <div class="event-card" data-aos>
+          <div class="event-icon">🎸</div>
+          <h3>Live Music</h3>
+          <p>Wednesdays to Thursdays — live performances by indie artists and jazz ensembles.</p>
+          <span class="event-day">Wed & Thu</span>
+        </div>
+        <div class="event-card" data-aos>
+          <div class="event-icon">🥂</div>
+          <h3>VIP Sundowns</h3>
+          <p>Sunday evenings reserved for elite experiences — champagne, sunset, and the city's finest crowd.</p>
+          <span class="event-day">Every Sunday</span>
+        </div>
+        <div class="event-card" data-aos>
+          <div class="event-icon">🎉</div>
+          <h3>Private Events</h3>
+          <p>Birthdays, anniversaries, corporate parties — curated exclusively for you and your guests.</p>
+          <span class="event-day">By Booking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="section gallery-section" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Moments & Memories</span>
+        <h2 id="gallery-heading" class="section-title">Gallery</h2>
+        <p class="section-desc">A glimpse into the world of The Secret Place.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall" data-aos>
+          <img src="images/hero_banner.jpg" alt="The Secret Place interior ambience" loading="lazy" />
+          <div class="gallery-overlay"><span>Ambience</span></div>
+        </div>
+        <div class="gallery-item" data-aos>
+          <img src="images/signature_drinks.jpg" alt="Signature cocktails glowing" loading="lazy" />
+          <div class="gallery-overlay"><span>Cocktails</span></div>
+        </div>
+        <div class="gallery-item" data-aos>
+          <img src="images/top_food.jpg" alt="Premium gourmet platter" loading="lazy" />
+          <div class="gallery-overlay"><span>Cuisine</span></div>
+        </div>
+        <div class="gallery-item wide" data-aos>
+          <img src="images/events_nightlife.jpg" alt="DJ night at The Secret Place" loading="lazy" />
+          <div class="gallery-overlay"><span>Nightlife</span></div>
+        </div>
+        <div class="gallery-item" data-aos>
+          <img src="images/hero_banner.jpg" alt="Cocktail bar setup" loading="lazy" />
+          <div class="gallery-overlay"><span>Bar</span></div>
+        </div>
+        <div class="gallery-item" data-aos>
+          <img src="images/signature_drinks.jpg" alt="Exotic mocktail" loading="lazy" />
+          <div class="gallery-overlay"><span>Mocktails</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION ===== -->
+  <section id="reservation" class="section reservation-section" aria-labelledby="reservation-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Secure Your Evening</span>
+        <h2 id="reservation-heading" class="section-title">Reserve Your Table</h2>
+        <p class="section-desc">Join a world of exclusive dining. Fill in your details and we'll confirm your reservation personally.</p>
+      </div>
+      <div class="reservation-wrap">
+        <form class="reservation-form" id="reservation-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Full Name</label>
+              <input type="text" id="res-name" name="name" placeholder="Your Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone Number</label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+91 00000 00000" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="res-time">Time</label>
+              <select id="res-time" name="time" required>
+                <option value="" disabled selected>Select Time</option>
+                <option>6:00 PM</option>
+                <option>6:30 PM</option>
+                <option>7:00 PM</option>
+                <option>7:30 PM</option>
+                <option>8:00 PM</option>
+                <option>8:30 PM</option>
+                <option>9:00 PM</option>
+                <option>9:30 PM</option>
+                <option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-guests">Number of Guests</label>
+              <select id="res-guests" name="guests" required>
+                <option value="" disabled selected>Select Guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5–8 Guests</option>
+                <option>9–15 Guests</option>
+                <option>16+ Guests (Private Event)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-occasion">Occasion (Optional)</label>
+              <select id="res-occasion" name="occasion">
+                <option value="" disabled selected>Select Occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Date Night</option>
+                <option>Corporate Dinner</option>
+                <option>Private Party</option>
+                <option>Just Visiting</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="res-message">Special Requests</label>
+            <textarea id="res-message" name="message" rows="4" placeholder="Any dietary requirements, seating preferences, or special notes..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold full-btn" id="submit-btn">
+            <span class="btn-text">Confirm Reservation</span>
+            <span class="btn-icon">✦</span>
+          </button>
+          <div class="form-success" id="form-success" aria-live="polite">
+            <span>✦</span> Your reservation has been received! We'll confirm shortly. <span>✦</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION & CONTACT ===== -->
+  <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Find Us</span>
+        <h2 id="contact-heading" class="section-title">Location & Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos>
+          <div class="contact-block">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h3>Address</h3>
+              <p>No.8/2, Behind Mallathahalli Lake Road,<br/>Near Nagarbhavi, Sir M. Vishweshwaraiah Layout,<br/>8th Block, Muddayanapalya, ITI Employees Layout,<br/>Annapurneshwari Nagar,<br/><strong>Bengaluru, Karnataka – 560091</strong></p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h3>Opening Hours</h3>
+              <p>Monday – Thursday: 5 PM – 1 AM<br/>Friday – Saturday: 5 PM – 2 AM<br/>Sunday: 4 PM – 12 AM</p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h3>Reservations & Enquiries</h3>
+              <p><a href="tel:+918880000000" class="contact-link">+91 88800 00000</a><br/>
+              <a href="mailto:hello@thesecretplace.in" class="contact-link">hello@thesecretplace.in</a></p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-map" data-aos>
+          <div class="map-wrapper">
+            <iframe
+              title="The Secret Place Resto Bar Location"
+              src="https://maps.google.com/maps?q=Annapurneshwari+Nagar,+Bengaluru,+Karnataka+560091&output=embed"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="images/logo.jpeg" alt="The Secret Place Restobar Logo" class="footer-logo-img" />
+      </div>
+      <p class="footer-tagline">Where Nights Turn Into Experiences</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#food">Food</a>
+        <a href="#about">Our Story</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reservation">Reserve</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Secret Place Resto Bar. All rights reserved. | Bengaluru, Karnataka</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
